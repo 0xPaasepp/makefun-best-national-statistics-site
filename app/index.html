@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NationStat — National statistics, clearly</title>
+<meta name="description" content="NationStat is a national statistics site: population, GDP, unemployment, life expectancy and more for 36 countries, from the World Bank, with charts, comparisons and rankings." />
+<link rel="stylesheet" href="/style.css" />
+<script type="module" src="/main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="6" height="12" rx="1" fill="#0f766e"/><rect x="12" y="9" width="6" height="19" rx="1" fill="#2563eb"/><rect x="22" y="3" width="6" height="25" rx="1" fill="#b45309"/></svg>
+      <span class="brand-text"><span class="brand-name">NationStat</span><span class="brand-tag">National statistics, clearly</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-route="overview">Overview</a>
+      <a href="#/compare" data-route="compare">Compare</a>
+      <a href="#/rankings" data-route="rankings">Rankings</a>
+      <a href="#/sources" data-route="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>NationStat is an independent statistics site. All figures: World Bank Open Data — World Development Indicators, retrieved 2026-11-28. <a href="#/sources">Sources &amp; methods</a></p>
+  </div>
+</footer>
+<noscript><p class="noscript">NationStat needs JavaScript to draw its charts and tables.</p></noscript>
+</body>
+</html>
